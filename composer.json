@@ -60,6 +60,5 @@
     "mdm",
     "dam",
     "skeleton"
-  ],
-  "minimum-stability": "beta"
+  ]
 }
