@@ -5,7 +5,7 @@ You need Docker, nothing else.
 
 ```bash
 docker run -u "$(id -u):$(id -g)" --rm -v "$PWD":/var/www/html catlynmdm/php:8.5 \
-    composer create-project catlyn/skeleton my-project
+    composer create-project --stability=beta catlyn/skeleton my-project
 cd my-project
 docker compose up -d
 docker compose exec php vendor/bin/catlyn-install
