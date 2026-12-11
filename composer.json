@@ -2,7 +2,7 @@
   "name": "catlyn/skeleton",
   "description": "Catlyn project skeleton: an empty Catlyn PIM / MDM application to start a project from",
   "type": "project",
-  "license": "GPL-3.0-or-later",
+  "license": "GPL-3.0-only",
   "homepage": "https://catlyn.io",
   "config": {
     "optimize-autoloader": true,
